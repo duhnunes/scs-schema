@@ -29,7 +29,7 @@
         "autopark",
         "job_delivery",
         "cat_scales",
-        "bus_stop",
+        "bus_stop_job",
         "special_job_offer",
         "special_job_sleep",
         "job_load",
@@ -39,7 +39,8 @@
         "filling_station",
         "viewpoint",
         "tourist_board",
-        "point_of_interest"
+        "point_of_interest",
+        "bus_stop_offer"
       ],
       "pointsTo": null,
       "status": "active",

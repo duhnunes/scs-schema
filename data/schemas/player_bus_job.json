@@ -146,7 +146,7 @@
       "isArray": false,
       "values": null,
       "pointsTo": null,
-      "status": "active",
+      "status": "legacy",
       "default": null,
       "expectedExtensions": null,
       "required": false,

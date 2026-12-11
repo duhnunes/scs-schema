@@ -39,6 +39,7 @@
         "time_remaining_early",
         "earliness",
         "time_elapsed",
+        "bus_displayed_schedule_difference",
         "distance_driven"
       ],
       "pointsTo": null,

@@ -24,36 +24,6 @@
       "internalOnly": false,
       "notes": "Type inferred from values in SCS game files."
     },
-    "combo1_name": {
-      "description": "",
-      "type": "string",
-      "isArray": false,
-      "values": null,
-      "pointsTo": null,
-      "status": "active",
-      "default": null,
-      "expectedExtensions": null,
-      "required": false,
-      "versionNote": null,
-      "supportsLocalization": false,
-      "internalOnly": false,
-      "notes": "Type inferred from values in SCS game files."
-    },
-    "edit1_name": {
-      "description": "",
-      "type": "string",
-      "isArray": false,
-      "values": null,
-      "pointsTo": null,
-      "status": "active",
-      "default": null,
-      "expectedExtensions": null,
-      "required": false,
-      "versionNote": null,
-      "supportsLocalization": false,
-      "internalOnly": false,
-      "notes": "Type inferred from values in SCS game files."
-    },
     "check1_name": {
       "description": "",
       "type": "string",
@@ -100,6 +70,36 @@
       "notes": "Type inferred from values in SCS game files."
     },
     "check4_name": {
+      "description": "",
+      "type": "string",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": "Type inferred from values in SCS game files."
+    },
+    "edit1_name": {
+      "description": "",
+      "type": "string",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": "Type inferred from values in SCS game files."
+    },
+    "combo1_name": {
       "description": "",
       "type": "string",
       "isArray": false,

@@ -124,6 +124,36 @@
       "internalOnly": false,
       "notes": ""
     },
+    "ext_look": {
+      "description": "",
+      "type": "token",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
+    "ext_variant": {
+      "description": "",
+      "type": "token",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
     "hide_in": {
       "description": "Flag for hiding the accessory from being drawn in specific views. Accessories whose model references mirror-reflection textures (e.g. the mirror itself) MUST be marked as not visible in mirrors.",
       "type": "u32",

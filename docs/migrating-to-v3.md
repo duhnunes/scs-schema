@@ -4,7 +4,7 @@ Format v3 changes the shape of the generated data. This guide is for **consumers
 
 ## Why
 
-v2 was written from the SCS modding wiki alone, which turned out to be incomplete: attributes missing, some types guessed (the wiki only says "uint"), and families of attributes described without names. v3 takes the list of classes, attributes and types from the game itself, so every unit class of the game is covered (1,327 in ATS 1.61, against 8 in v2) and every type is the one the game uses. A few classes and attributes (19 classes, 1 attribute) appear in SCS's game files but not in the game's own class list; they are included too, with the type inferred from the values in those files and a note saying so.
+v2 was written from the SCS modding wiki alone, which turned out to be incomplete: attributes missing, some types guessed (the wiki only says "uint"), and families of attributes described without names. v3 takes the list of classes, attributes and types from the game itself, so every unit class of the game is covered (1,330 in ATS 1.62, against 8 in v2) and every type is the one the game uses. A few classes and attributes (20 classes, 1 attribute) appear in SCS's game files but not in the game's own class list; they are included too, with the type inferred from the values in those files and a note saying so.
 
 ## Where the files are
 
@@ -26,7 +26,7 @@ Namespaced classes (`ui::text_common`) are stored with `::` written as `.`: `ui.
 - `description` can be `""`.
 - `dynamicAttributeGroups` is **removed**. It existed for attribute families the wiki didn't name; every attribute is now named individually in `key`.
 - Manifest entries keep the same fields; `documentationStatus` can be `"undocumented"`.
-- **3.1.0** adds `gameUnits` to each manifest entry: how many units of that class exist in SCS's own game files (`0` when never seen). Useful to rank class completion. The counts come from `data/game-usage.json`, which records the game version and the archives they were taken from; classes that live mostly in archives not counted there (e.g. truck DLCs) are undercounted. The field may be absent, so treat it as optional.
+- **3.1.0** adds `gameUnits` to each manifest entry: how many units of that class exist in SCS's own game files (`0` when never seen). Useful to rank class completion. The counts come from `data/game-usage.json`, which records the game version they were counted from (every archive of that version). The field may be absent, so treat it as optional.
 
 Within 3.x, changes only add optional fields, so a consumer can accept any `3.*`.
 

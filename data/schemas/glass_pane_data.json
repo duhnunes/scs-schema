@@ -62,7 +62,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "tobj"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -87,6 +89,21 @@
       "notes": ""
     },
     "depth_range": {
+      "description": "",
+      "type": "float",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
+    "depth_bias": {
       "description": "",
       "type": "float",
       "isArray": false,

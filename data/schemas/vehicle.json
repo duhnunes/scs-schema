@@ -264,6 +264,21 @@
       "internalOnly": false,
       "notes": ""
     },
+    "requested_passenger_mass": {
+      "description": "",
+      "type": "float",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
     "interior_look_presets": {
       "description": "",
       "type": "float",
