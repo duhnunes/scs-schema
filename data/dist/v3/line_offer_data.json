@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "documentationStatus": "undocumented"
   },
   "scope": "line_offer_data",
@@ -75,6 +75,21 @@
       "notes": ""
     },
     "targets_times": {
+      "description": "",
+      "type": "uint",
+      "isArray": true,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
+    "targets_ferry_times": {
       "description": "",
       "type": "uint",
       "isArray": true,

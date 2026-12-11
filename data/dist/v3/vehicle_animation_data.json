@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "documentationStatus": "undocumented"
   },
   "scope": "vehicle_animation_data",
@@ -44,6 +44,7 @@
       "type": "enum",
       "isArray": false,
       "values": [
+        "axle_lift",
         "entrance_doors",
         "entrance_doors_uk",
         "headlights",

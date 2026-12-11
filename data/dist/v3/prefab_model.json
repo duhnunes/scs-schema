@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "documentationStatus": "undocumented"
   },
   "scope": "prefab_model",
@@ -165,11 +165,17 @@
       "internalOnly": false,
       "notes": ""
     },
-    "gps_avoid": {
+    "nav_mode": {
       "description": "",
-      "type": "bool",
+      "type": "enum",
       "isArray": false,
-      "values": null,
+      "values": [
+        "normal",
+        "gps_avoid",
+        "truck_only",
+        "bus_only",
+        "car_only"
+      ],
       "pointsTo": null,
       "status": "active",
       "default": null,
@@ -522,6 +528,21 @@
       "pointsTo": [
         "road_look"
       ],
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
+    "gps_avoid": {
+      "description": "",
+      "type": "bool",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
       "status": "active",
       "default": null,
       "expectedExtensions": null,

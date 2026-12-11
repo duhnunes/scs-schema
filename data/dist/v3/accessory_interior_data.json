@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "documentationStatus": "undocumented"
   },
   "scope": "accessory_interior_data",
@@ -648,7 +648,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -678,7 +680,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -693,7 +697,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -757,7 +763,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -772,7 +780,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -787,7 +797,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -802,7 +814,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -1058,7 +1072,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -1186,7 +1202,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -1252,7 +1270,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -1282,7 +1302,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -1297,7 +1319,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -1529,6 +1553,36 @@
       "internalOnly": false,
       "notes": ""
     },
+    "entrance_doors_stick_anim": {
+      "description": "",
+      "type": "string",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
+    "frontdoor_stick_anim": {
+      "description": "",
+      "type": "string",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
     "right_window_anim": {
       "description": "",
       "type": "string",
@@ -1669,7 +1723,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -1684,7 +1740,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -1955,7 +2013,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -2068,7 +2128,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -2083,7 +2145,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -2149,7 +2213,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "pma"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,
@@ -2157,6 +2223,23 @@
       "notes": ""
     },
     "indicator_blind_spot_right": {
+      "description": "",
+      "type": "string",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": [
+        "pma"
+      ],
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
+    "indicator_entrance_doors": {
       "description": "",
       "type": "string",
       "isArray": false,

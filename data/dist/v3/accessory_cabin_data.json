@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "documentationStatus": "wip"
   },
   "scope": "accessory_cabin_data",
@@ -563,6 +563,21 @@
       "supportsLocalization": false,
       "internalOnly": false,
       "notes": "4air is the EU type, hinge2air the US type."
+    },
+    "doors": {
+      "description": "",
+      "type": "uint",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
     },
     "sound_horn": {
       "description": "",

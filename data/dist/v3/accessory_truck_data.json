@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "documentationStatus": "undocumented"
   },
   "scope": "accessory_truck_data",
@@ -401,6 +401,21 @@
       "inheritedFrom": "accessory_vehicle_data"
     },
     "driver_animation": {
+      "description": "",
+      "type": "string",
+      "isArray": false,
+      "values": null,
+      "pointsTo": null,
+      "status": "active",
+      "default": null,
+      "expectedExtensions": null,
+      "required": false,
+      "versionNote": null,
+      "supportsLocalization": false,
+      "internalOnly": false,
+      "notes": ""
+    },
+    "driver_model": {
       "description": "",
       "type": "string",
       "isArray": false,

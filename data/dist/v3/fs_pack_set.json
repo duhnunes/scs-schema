@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "documentationStatus": "undocumented"
   },
   "scope": "fs_pack_set",
@@ -32,7 +32,9 @@
       "pointsTo": null,
       "status": "active",
       "default": null,
-      "expectedExtensions": null,
+      "expectedExtensions": [
+        "2"
+      ],
       "required": false,
       "versionNote": null,
       "supportsLocalization": false,

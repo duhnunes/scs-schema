@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "documentationStatus": "undocumented"
   },
   "scope": "truck_analysis_data",
@@ -46,9 +46,15 @@
         "steer_angle",
         "retarder",
         "fuel_tank",
+        "width",
+        "height",
+        "length",
+        "seats",
+        "doors",
         "normal_cargo_base",
         "heavy_cargo_base",
-        "maneuverability_base"
+        "maneuverability_base",
+        "economy_base"
       ],
       "pointsTo": null,
       "status": "active",
