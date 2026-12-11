@@ -1,6 +1,6 @@
 {
   "formatVersion": "3.1.0",
-  "generatedAt": "2026-10-22T04:55:42.314Z",
+  "generatedAt": "2026-12-11T13:18:49.817Z",
   "schemas": {
     "academy_adjuster_tutorial_hdl": {
       "name": "academy_adjuster_tutorial_hdl",
@@ -401,10 +401,10 @@
     "accessory_addon_bus_panel_data": {
       "name": "accessory_addon_bus_panel_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_addon_bus_panel_data.json",
-      "hash": "sha256:5c724731fc3c831394fe21fb96d5c94b36bd6f940cd517c6323b3f9dd4658f4f",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_addon_bus_panel_data.json",
+      "hash": "sha256:1bc0678907eb3660c4d430a038f03554ca28f34f608ae2fdc43efe7a920d6daa",
       "metaVersion": "0.1.0",
-      "size": 13644,
+      "size": 14465,
       "superclass": "accessory_addon_data",
       "documentationStatus": "undocumented",
       "gameUnits": 0
@@ -412,43 +412,43 @@
     "accessory_addon_data": {
       "name": "accessory_addon_data",
       "description": "Used for vehicle accessories which add a visible component to a vehicle. Defines the paths to the visible models and their configuration (variant, look, excluded views), and the collision mesh path if applicable.",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_addon_data.json",
-      "hash": "sha256:19f31ebe302cb3337416f6f93d83a8f529acaf420d16f447a39f6310963704c5",
-      "metaVersion": "1.0.0",
-      "size": 12636,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_addon_data.json",
+      "hash": "sha256:072527c1c3fcd662cff09543a363e9d9059727df6582dff00a16f44c867df67a",
+      "metaVersion": "1.1.0",
+      "size": 13363,
       "superclass": "accessory_data",
       "documentationStatus": "wip",
-      "gameUnits": 3281
+      "gameUnits": 6872
     },
     "accessory_addon_int_data": {
       "name": "accessory_addon_int_data",
       "description": "The accessory_addon_int_data unit class is used for vehicle accessories which add a visible component to a vehicle with a movement simulation dependent on actual physics. This is used for customization of the player's vehicle, most commonly for some hanging parts or bobbleheads.",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_addon_int_data.json",
-      "hash": "sha256:a24c0933fb441440ae9e19cef27a6c3fc8d20845e348df22f47c499d7e9ac1d2",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_addon_int_data.json",
+      "hash": "sha256:7c64ffd59b6ae9919c08d6a52206e5ba701ec48e4224dd065918ab8b24724ce0",
       "metaVersion": "0.1.0",
-      "size": 13594,
+      "size": 14415,
       "superclass": "accessory_addon_data",
       "documentationStatus": "wip",
-      "gameUnits": 2828
+      "gameUnits": 6742
     },
     "accessory_addon_int_ui_data": {
       "name": "accessory_addon_int_ui_data",
       "description": "The accessory_addon_int_ui_data unit class is used for vehicle accessories which add a visible component to a vehicle with dynamic UI screen components. This is used for customization of the player's vehicle, most commonly for additional GPS navigation screen or phones with clocks etc.\n\nUI scripts of this accessory can access the same ID elements as dashboard or gps interior scripts, more info: https://modding.scssoft.com/wiki/Documentation/Engine/Truck_Interior_Animations_and_IDs#Dashboards_IDs",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_addon_int_ui_data.json",
-      "hash": "sha256:b68415e39d2949610e663497eeed0ac0c1f23bf2caeb3d391893bf7f75764ebf",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_addon_int_ui_data.json",
+      "hash": "sha256:9f8b008d2e3e75da4362c4e5dc55c7bbbe8bf2a5b5f710719f02ba45f51eae92",
       "metaVersion": "0.1.0",
-      "size": 14796,
+      "size": 15617,
       "superclass": "accessory_addon_data",
       "documentationStatus": "wip",
-      "gameUnits": 36
+      "gameUnits": 39
     },
     "accessory_addon_painted_data": {
       "name": "accessory_addon_painted_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_addon_painted_data.json",
-      "hash": "sha256:045ed15fcf868c3fc1bb505912aee3ff4074da5a3f8c09fb589d9d90b7cf7254",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_addon_painted_data.json",
+      "hash": "sha256:3b3302abc10dd20c7b4a1feaee88c2be2b07b2aa6c31fe59208d4ba6ac4b252d",
       "metaVersion": "0.1.0",
-      "size": 13266,
+      "size": 14087,
       "superclass": "accessory_addon_data",
       "documentationStatus": "undocumented",
       "gameUnits": 0
@@ -456,43 +456,43 @@
     "accessory_addon_patch_data": {
       "name": "accessory_addon_patch_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_addon_patch_data.json",
-      "hash": "sha256:a5af93c6d84e7ec37297e3efb402bea9a5e64dd7bdf805772952358f3441b45f",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_addon_patch_data.json",
+      "hash": "sha256:a014817b2ed2b350f67c65d2ba9f9f807dd0ea8ccc0c2d8cae9610b4f05aaf15",
       "metaVersion": "0.1.0",
-      "size": 13292,
+      "size": 14113,
       "superclass": "accessory_addon_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 18
+      "gameUnits": 96
     },
     "accessory_addon_tank_data": {
       "name": "accessory_addon_tank_data",
       "description": "The accessory_addon_tank_data unit class is used for adding accessory based tank data container. For player trucks, units of this type are usually defined in \"/def/vehicle/truck/<brand.model>/accessory/tank/*.sii\" and valid unit names end in \"tank\".",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_addon_tank_data.json",
-      "hash": "sha256:30bb44b84d6b50fc8b6e297bb8b1ea3017d0d9b1b26466e3bc95c5f0306a6a02",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_addon_tank_data.json",
+      "hash": "sha256:597add84e6a7dff50d258c4ed7498502d78987a0e784729f072b80bf0a1f51c5",
       "metaVersion": "0.1.0",
-      "size": 14364,
+      "size": 15185,
       "superclass": "accessory_addon_data",
       "documentationStatus": "wip",
-      "gameUnits": 75
+      "gameUnits": 138
     },
     "accessory_addon_trailer_cables_data": {
       "name": "accessory_addon_trailer_cables_data",
       "description": "The \"accessory_addon_trailer_cables_data\" unit class is used for adding dynamic trailer cables between a vehicle and its trailer. For player trucks, units of this type are usually defined in \"/def/vehicle/truck/<brand.model>/accessory/trlr_cables/*.sii\" and valid unit names end in \".trlr_cables\". For player trailers, units of this type are usually defined in \"/def/vehicle/trailer/<trailer_name>/accessory/trlr_cables/*.sii\" and valid unit names end in \".trlr_cables\".",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_addon_trailer_cables_data.json",
-      "hash": "sha256:209b046dafb4d726943d698eed1ea9502cbeab58db3f76c1535470835284feb5",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_addon_trailer_cables_data.json",
+      "hash": "sha256:cf5de3132f5ad6777c30f5a6208328870863e2b8c43b21e1b60ab276d750d80d",
       "metaVersion": "0.1.0",
-      "size": 13851,
+      "size": 14672,
       "superclass": "accessory_addon_data",
       "documentationStatus": "wip",
-      "gameUnits": 49
+      "gameUnits": 109
     },
     "accessory_animated_addon_data": {
       "name": "accessory_animated_addon_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_animated_addon_data.json",
-      "hash": "sha256:c4077b5d1f0dd9f62c03ed5165965d57964f59d0fadf6750ecc8b72a8ae8d29b",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_animated_addon_data.json",
+      "hash": "sha256:edef26d932073f5347b988b63b658ab93bf3c7f69053e73970978b346b52ef16",
       "metaVersion": "0.1.0",
-      "size": 13303,
+      "size": 14124,
       "superclass": "accessory_addon_data",
       "documentationStatus": "undocumented",
       "gameUnits": 0
@@ -500,13 +500,13 @@
     "accessory_cabin_data": {
       "name": "accessory_cabin_data",
       "description": "Configures the models for the cabin of the player's vehicle. Units of this type are found in /def/vehicle/truck/<brand.model>/cabin/.",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_cabin_data.json",
-      "hash": "sha256:058c6b63b38154d876e0a77197daaa81b1b75ed9972b57be532c3410454172df",
-      "metaVersion": "1.0.0",
-      "size": 21058,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_cabin_data.json",
+      "hash": "sha256:69339bbfdfbec3788f951028e7e14b2225b60113bda163b0f460a8c4abafed68",
+      "metaVersion": "1.1.0",
+      "size": 21416,
       "superclass": "accessory_data",
       "documentationStatus": "wip",
-      "gameUnits": 4
+      "gameUnits": 61
     },
     "accessory_cargo_data": {
       "name": "accessory_cargo_data",
@@ -517,7 +517,7 @@
       "size": 11770,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 587
+      "gameUnits": 708
     },
     "accessory_chassis_data": {
       "name": "accessory_chassis_data",
@@ -528,7 +528,7 @@
       "size": 32891,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 1115
+      "gameUnits": 1505
     },
     "accessory_data": {
       "name": "accessory_data",
@@ -544,13 +544,13 @@
     "accessory_engine_data": {
       "name": "accessory_engine_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_engine_data.json",
-      "hash": "sha256:45c98e4474346fe7f788b1d64717fa13288270a619ade2ae4cf04cce20f875a8",
-      "metaVersion": "0.1.0",
-      "size": 21301,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_engine_data.json",
+      "hash": "sha256:735e32d3b5ed26f798b89b349a2c1723cb1465e20095cf11ccd0ce6f1817a1ac",
+      "metaVersion": "0.2.0",
+      "size": 21670,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 14
+      "gameUnits": 177
     },
     "accessory_filters_hdl": {
       "name": "accessory_filters_hdl",
@@ -572,7 +572,7 @@
       "size": 49606,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 2
+      "gameUnits": 27
     },
     "accessory_hookup_data": {
       "name": "accessory_hookup_data",
@@ -583,7 +583,7 @@
       "size": 9891,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 15
+      "gameUnits": 16
     },
     "accessory_hookup_int_data": {
       "name": "accessory_hookup_int_data",
@@ -594,7 +594,7 @@
       "size": 10564,
       "superclass": "accessory_hookup_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 68
+      "gameUnits": 86
     },
     "accessory_hookup_int_ui_data": {
       "name": "accessory_hookup_int_ui_data",
@@ -610,10 +610,10 @@
     "accessory_horn_addon_data": {
       "name": "accessory_horn_addon_data",
       "description": "An extension of accessory_addon_data used specifically for air horn accessories. Functions the same as accessory_addon_data, adding the sound_path attribute to bind a horn sound event to the accessory.",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_horn_addon_data.json",
-      "hash": "sha256:6d0c9d2c2758900ca49984587ef3c1aed995402fd3821013bdb537bf418884f5",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_horn_addon_data.json",
+      "hash": "sha256:77208241cc92d988ede5c635ce9d371f086489b53b2022bc491636880722fd6d",
       "metaVersion": "1.0.0",
-      "size": 13818,
+      "size": 14639,
       "superclass": "accessory_addon_data",
       "documentationStatus": "complete",
       "gameUnits": 0
@@ -627,18 +627,18 @@
       "size": 11367,
       "superclass": "accessory_hookup_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 8
+      "gameUnits": 10
     },
     "accessory_interior_data": {
       "name": "accessory_interior_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_interior_data.json",
-      "hash": "sha256:f3283abfb545d5f788e53e85947a84952d82119747f71179adb249e74ef70a1b",
-      "metaVersion": "0.1.0",
-      "size": 92284,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_interior_data.json",
+      "hash": "sha256:5a3dac95294ac2962f9cd94868e6b641b742013e7dcd0d0fa7573359c00f5554",
+      "metaVersion": "0.2.0",
+      "size": 93779,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 32
+      "gameUnits": 265
     },
     "accessory_paint_job_data": {
       "name": "accessory_paint_job_data",
@@ -649,7 +649,7 @@
       "size": 18330,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 1219
+      "gameUnits": 7691
     },
     "accessory_rim_data": {
       "name": "accessory_rim_data",
@@ -660,7 +660,7 @@
       "size": 10186,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 389
+      "gameUnits": 399
     },
     "accessory_trailer_body_data": {
       "name": "accessory_trailer_body_data",
@@ -671,7 +671,7 @@
       "size": 16943,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 128
+      "gameUnits": 275
     },
     "accessory_trailer_data": {
       "name": "accessory_trailer_data",
@@ -682,7 +682,7 @@
       "size": 11792,
       "superclass": "accessory_vehicle_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 17
+      "gameUnits": 32
     },
     "accessory_transmission_data": {
       "name": "accessory_transmission_data",
@@ -693,18 +693,18 @@
       "size": 14306,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 11
+      "gameUnits": 181
     },
     "accessory_truck_data": {
       "name": "accessory_truck_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/accessory_truck_data.json",
-      "hash": "sha256:3b3ab67fa011c4e90a879bc974b687b957a66fc264b7bcdcbe24c50bcbadb1b9",
-      "metaVersion": "0.1.0",
-      "size": 18977,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/accessory_truck_data.json",
+      "hash": "sha256:213b4669a1d9da5df695c17cca09dba046ddffda14c3c83e6e517205d7756462",
+      "metaVersion": "0.2.0",
+      "size": 19344,
       "superclass": "accessory_vehicle_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 1
+      "gameUnits": 19
     },
     "accessory_vehicle_data": {
       "name": "accessory_vehicle_data",
@@ -726,7 +726,7 @@
       "size": 12744,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 184
+      "gameUnits": 203
     },
     "account_info": {
       "name": "account_info",
@@ -1325,10 +1325,10 @@
     "achievement_unique_delivery_points": {
       "name": "achievement_unique_delivery_points",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/achievement_unique_delivery_points.json",
-      "hash": "sha256:f889fe86a4d047e9d5df4726c41171c2abee9c29a6f3fbb149446c88f8cf3012",
-      "metaVersion": "0.1.0",
-      "size": 2025,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/achievement_unique_delivery_points.json",
+      "hash": "sha256:94e65f354eb13182f207fe341ee7c8cd081fb78494bab11c967415fe0a789cfa",
+      "metaVersion": "0.2.0",
+      "size": 2881,
       "superclass": "achievement_delivery_condition",
       "documentationStatus": "undocumented",
       "gameUnits": 0
@@ -1397,7 +1397,7 @@
       "size": 5116,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 3
+      "gameUnits": 4
     },
     "adviser_hud_dispatch_hdl": {
       "name": "adviser_hud_dispatch_hdl",
@@ -1408,7 +1408,7 @@
       "size": 720,
       "superclass": "ui::handler",
       "documentationStatus": "undocumented",
-      "gameUnits": 3
+      "gameUnits": 4
     },
     "adviser_hud_legends_hdl": {
       "name": "adviser_hud_legends_hdl",
@@ -1507,7 +1507,7 @@
       "size": 9636,
       "superclass": "trigger_hookup",
       "documentationStatus": "undocumented",
-      "gameUnits": 50
+      "gameUnits": 51
     },
     "animated_hookup": {
       "name": "animated_hookup",
@@ -1936,7 +1936,7 @@
       "size": 6525,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 565
+      "gameUnits": 573
     },
     "building_scheme": {
       "name": "building_scheme",
@@ -1947,7 +1947,7 @@
       "size": 2833,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 553
+      "gameUnits": 560
     },
     "bus_career_delivery_log_tab_hdl": {
       "name": "bus_career_delivery_log_tab_hdl",
@@ -1958,7 +1958,7 @@
       "size": 811,
       "superclass": "career_delivery_log_tab_base_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "bus_dealer_online_hdl": {
       "name": "bus_dealer_online_hdl",
@@ -1969,7 +1969,7 @@
       "size": 787,
       "superclass": "vehicle_dealer_online_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "bus_desktop_bcg_hdl": {
       "name": "bus_desktop_bcg_hdl",
@@ -1980,15 +1980,15 @@
       "size": 742,
       "superclass": "desktop_bcg_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "bus_economy_data": {
       "name": "bus_economy_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/bus_economy_data.json",
-      "hash": "sha256:d72c8f733a0805b55f3c4c79c80734911fd9aae8dd59be1afec1a56d990cba12",
-      "metaVersion": "0.1.0",
-      "size": 26772,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/bus_economy_data.json",
+      "hash": "sha256:7b7898e82c1e30c2afb3d2265a748ce96d453d12f266c4a11e3ef09bac192aff",
+      "metaVersion": "0.2.0",
+      "size": 30598,
       "superclass": null,
       "documentationStatus": "undocumented",
       "gameUnits": 0
@@ -2002,7 +2002,7 @@
       "size": 774,
       "superclass": "job_shared_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "bus_job_log": {
       "name": "bus_job_log",
@@ -2035,7 +2035,18 @@
       "size": 741,
       "superclass": "screen_base_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
+    },
+    "bus_job_widget_hdl": {
+      "name": "bus_job_widget_hdl",
+      "description": "",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/bus_job_widget_hdl.json",
+      "hash": "sha256:93ec610c7159c33595c29c7494844859b108dbd1181caf9601d3333072b9a0b6",
+      "metaVersion": "0.1.0",
+      "size": 666,
+      "superclass": null,
+      "documentationStatus": "undocumented",
+      "gameUnits": 1
     },
     "bus_navigation_target": {
       "name": "bus_navigation_target",
@@ -2079,7 +2090,7 @@
       "size": 768,
       "superclass": "triggered_window_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "camera_animation_info": {
       "name": "camera_animation_info",
@@ -2090,7 +2101,7 @@
       "size": 3211,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 115
+      "gameUnits": 143
     },
     "camera_azimuth_range": {
       "name": "camera_azimuth_range",
@@ -2101,7 +2112,7 @@
       "size": 5078,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 22
+      "gameUnits": 204
     },
     "camera_manager": {
       "name": "camera_manager",
@@ -2113,6 +2124,17 @@
       "superclass": null,
       "documentationStatus": "undocumented",
       "gameUnits": 0
+    },
+    "car_brands_data": {
+      "name": "car_brands_data",
+      "description": "",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/car_brands_data.json",
+      "hash": "sha256:92f7bba1f2b98a40bc803395bbf886e7510357afc6fe107946329d58a65dd725",
+      "metaVersion": "0.1.0",
+      "size": 973,
+      "superclass": null,
+      "documentationStatus": "undocumented",
+      "gameUnits": 1
     },
     "car_career_log_tab_hdl": {
       "name": "car_career_log_tab_hdl",
@@ -2376,7 +2398,7 @@
       "size": 1347,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 50
+      "gameUnits": 67
     },
     "cargo_data": {
       "name": "cargo_data",
@@ -2387,7 +2409,7 @@
       "size": 7512,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 291
+      "gameUnits": 362
     },
     "cargo_def": {
       "name": "cargo_def",
@@ -2398,7 +2420,7 @@
       "size": 605,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 15428
+      "gameUnits": 19090
     },
     "cargo_lashing_gear": {
       "name": "cargo_lashing_gear",
@@ -2420,7 +2442,7 @@
       "size": 1763,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 146
+      "gameUnits": 494
     },
     "cargo_load_screen_hdl": {
       "name": "cargo_load_screen_hdl",
@@ -2453,7 +2475,7 @@
       "size": 3590,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 304
+      "gameUnits": 376
     },
     "cargo_name_mapping": {
       "name": "cargo_name_mapping",
@@ -2574,7 +2596,7 @@
       "size": 7071,
       "superclass": "core_camera",
       "documentationStatus": "undocumented",
-      "gameUnits": 27
+      "gameUnits": 33
     },
     "city_data": {
       "name": "city_data",
@@ -2585,7 +2607,7 @@
       "size": 13487,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 77
+      "gameUnits": 178
     },
     "climate_profile": {
       "name": "climate_profile",
@@ -2596,7 +2618,7 @@
       "size": 7278,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 12
+      "gameUnits": 11
     },
     "closeable_overlay_hdl": {
       "name": "closeable_overlay_hdl",
@@ -2684,7 +2706,7 @@
       "size": 965,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 579
+      "gameUnits": 1271
     },
     "company_job_hdl": {
       "name": "company_job_hdl",
@@ -2706,7 +2728,7 @@
       "size": 3952,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 218
+      "gameUnits": 217
     },
     "company_portals_def": {
       "name": "company_portals_def",
@@ -2717,7 +2739,7 @@
       "size": 2488,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 2187
+      "gameUnits": 0
     },
     "compass_hookup": {
       "name": "compass_hookup",
@@ -2939,6 +2961,17 @@
       "documentationStatus": "undocumented",
       "gameUnits": 0
     },
+    "country_bus_data": {
+      "name": "country_bus_data",
+      "description": "",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/country_bus_data.json",
+      "hash": "sha256:d2565b6471f94a418a6d6c6031f482359710899f3c5840776134fd03a4c276b3",
+      "metaVersion": "0.1.0",
+      "size": 623,
+      "superclass": null,
+      "documentationStatus": "undocumented",
+      "gameUnits": 0
+    },
     "country_data": {
       "name": "country_data",
       "description": "",
@@ -2948,7 +2981,7 @@
       "size": 19008,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 22
+      "gameUnits": 21
     },
     "country_speed_limit": {
       "name": "country_speed_limit",
@@ -2992,7 +3025,7 @@
       "size": 1390,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 266
+      "gameUnits": 291
     },
     "country_traffic_vehicle": {
       "name": "country_traffic_vehicle",
@@ -3025,7 +3058,7 @@
       "size": 8310,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 1796
+      "gameUnits": 1826
     },
     "cutscene_action": {
       "name": "cutscene_action",
@@ -3069,7 +3102,7 @@
       "size": 6192,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 600
+      "gameUnits": 883
     },
     "cutscene_hookup": {
       "name": "cutscene_hookup",
@@ -3080,7 +3113,7 @@
       "size": 11459,
       "superclass": "trigger_hookup",
       "documentationStatus": "undocumented",
-      "gameUnits": 54
+      "gameUnits": 55
     },
     "cutscene_instance": {
       "name": "cutscene_instance",
@@ -3091,7 +3124,7 @@
       "size": 11863,
       "superclass": "cutscene_hookup",
       "documentationStatus": "undocumented",
-      "gameUnits": 90
+      "gameUnits": 95
     },
     "cutscene_manager": {
       "name": "cutscene_manager",
@@ -3454,7 +3487,7 @@
       "size": 3232,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 406
+      "gameUnits": 413
     },
     "dialog_layout": {
       "name": "dialog_layout",
@@ -3575,7 +3608,7 @@
       "size": 7005,
       "superclass": "package",
       "documentationStatus": "undocumented",
-      "gameUnits": 10
+      "gameUnits": 56
     },
     "dlc_spotlight_widget_hdl": {
       "name": "dlc_spotlight_widget_hdl",
@@ -4147,7 +4180,7 @@
       "size": 1454,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 684
+      "gameUnits": 702
     },
     "eut2_effect_interface": {
       "name": "eut2_effect_interface",
@@ -4158,7 +4191,7 @@
       "size": 1010,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 17017
+      "gameUnits": 17057
     },
     "eut2_effect_names": {
       "name": "eut2_effect_names",
@@ -4444,7 +4477,7 @@
       "size": 2093,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 1
+      "gameUnits": 0
     },
     "event_hud_notice_hdl": {
       "name": "event_hud_notice_hdl",
@@ -4598,7 +4631,7 @@
       "size": 1711,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 69
+      "gameUnits": 72
     },
     "feat_data": {
       "name": "feat_data",
@@ -4631,7 +4664,7 @@
       "size": 2799,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 2
+      "gameUnits": 4
     },
     "ferry_data": {
       "name": "ferry_data",
@@ -4642,7 +4675,7 @@
       "size": 3153,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 2
+      "gameUnits": 4
     },
     "ferry_hdl": {
       "name": "ferry_hdl",
@@ -4697,7 +4730,7 @@
       "size": 805,
       "superclass": "final_bus_stop_base_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "final_bus_stop_schedule_hdl": {
       "name": "final_bus_stop_schedule_hdl",
@@ -4708,7 +4741,7 @@
       "size": 814,
       "superclass": "final_bus_stop_base_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "final_bus_stop_screen_params": {
       "name": "final_bus_stop_screen_params",
@@ -4724,9 +4757,9 @@
     "find_dialog_non_visual_item": {
       "name": "find_dialog_non_visual_item",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@d29919fa32d8f0971c66084778a912997292ea8f/data/dist/v3/find_dialog_non_visual_item.json",
-      "hash": "sha256:03f8098bbf4c0720aa05ad658e2e7468008dc9f19351dae4d9320b20b49e8d0d",
-      "metaVersion": "0.1.0",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/find_dialog_non_visual_item.json",
+      "hash": "sha256:8a0bbc386d21b6052722776fab891924061efde2253605aa8c4ac1577770169f",
+      "metaVersion": "0.2.0",
       "size": 3540,
       "superclass": null,
       "documentationStatus": "undocumented",
@@ -4785,7 +4818,7 @@
       "size": 6434,
       "superclass": "model_hookup",
       "documentationStatus": "undocumented",
-      "gameUnits": 15
+      "gameUnits": 14
     },
     "flare_blink": {
       "name": "flare_blink",
@@ -4840,7 +4873,7 @@
       "size": 15356,
       "superclass": "light_source",
       "documentationStatus": "undocumented",
-      "gameUnits": 57
+      "gameUnits": 63
     },
     "fleet_manager_hdl": {
       "name": "fleet_manager_hdl",
@@ -4944,13 +4977,13 @@
     "fs_pack_set": {
       "name": "fs_pack_set",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/fs_pack_set.json",
-      "hash": "sha256:646f1410fbf8fc379a5abbbb6a4304b1a3957d178de531c884e7f4be00a732a6",
-      "metaVersion": "0.1.0",
-      "size": 2076,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/fs_pack_set.json",
+      "hash": "sha256:2d1d886ecaa07cbefd1c7b43102656315e6d3f1e35f044769f5e6d04956fd2da",
+      "metaVersion": "0.2.0",
+      "size": 2093,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "fx_hdl": {
       "name": "fx_hdl",
@@ -5318,13 +5351,13 @@
     "glass_pane_data": {
       "name": "glass_pane_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/glass_pane_data.json",
-      "hash": "sha256:5ac9e83ae41d6df4507a59ef82c8734040f2069f335cf177cf766488ef41800e",
-      "metaVersion": "0.1.0",
-      "size": 5080,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/glass_pane_data.json",
+      "hash": "sha256:11409030226e5ab46a72aef2ecdd8d5741bbef48c2794c510f37224b276184b7",
+      "metaVersion": "0.2.0",
+      "size": 5464,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 11
+      "gameUnits": 119
     },
     "global_input_config": {
       "name": "global_input_config",
@@ -5648,10 +5681,10 @@
     "hcd::on_job": {
       "name": "hcd::on_job",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/hcd.on_job.json",
-      "hash": "sha256:ee74a6c98da9ea66c2a60a5aa8c018974e178bb766f6bf58cf8bcc131b484716",
-      "metaVersion": "0.1.0",
-      "size": 2886,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/hcd.on_job.json",
+      "hash": "sha256:1f410fca6bfd88f9661f1357339c88bf590968e072d7a6c38033d1a57097609f",
+      "metaVersion": "0.2.0",
+      "size": 2931,
       "superclass": "tutorial_hint_condition",
       "documentationStatus": "undocumented",
       "gameUnits": 5
@@ -5659,10 +5692,10 @@
     "hcd::on_trigger": {
       "name": "hcd::on_trigger",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/hcd.on_trigger.json",
-      "hash": "sha256:13b85e8cf1c8f853ab340f7878aeb79c9909357e6706887eb250fed7a6bafd12",
-      "metaVersion": "0.1.0",
-      "size": 2076,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/hcd.on_trigger.json",
+      "hash": "sha256:a0116cc9beb4eeae4a585cbc38f6365ec269ee6a6b270ae27d9b06f8afa9568e",
+      "metaVersion": "0.2.0",
+      "size": 2106,
       "superclass": "tutorial_hint_condition",
       "documentationStatus": "undocumented",
       "gameUnits": 2
@@ -5940,7 +5973,7 @@
       "size": 1732,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 1950
+      "gameUnits": 1975
     },
     "image_cache_info": {
       "name": "image_cache_info",
@@ -6270,7 +6303,7 @@
       "size": 2512,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 147
+      "gameUnits": 148
     },
     "journey_events_data": {
       "name": "journey_events_data",
@@ -6325,7 +6358,7 @@
       "size": 16816,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 82
+      "gameUnits": 83
     },
     "journey_events_road_event_data": {
       "name": "journey_events_road_event_data",
@@ -6413,7 +6446,7 @@
       "size": 4592,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 132
+      "gameUnits": 174
     },
     "license_plate_manager": {
       "name": "license_plate_manager",
@@ -6435,15 +6468,15 @@
       "size": 13929,
       "superclass": "flare",
       "documentationStatus": "undocumented",
-      "gameUnits": 643
+      "gameUnits": 641
     },
     "line_offer_data": {
       "name": "line_offer_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/line_offer_data.json",
-      "hash": "sha256:decff972605ae2389a938b6f11d55e1089da1f99c3e5092d653fb1f79d41459c",
-      "metaVersion": "0.1.0",
-      "size": 5098,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/line_offer_data.json",
+      "hash": "sha256:9f36ad671091ecd088d196d34ccdb127197b9664ebfb80d6a47470da8b2d1ae7",
+      "metaVersion": "0.2.0",
+      "size": 5469,
       "superclass": null,
       "documentationStatus": "undocumented",
       "gameUnits": 0
@@ -6534,7 +6567,7 @@
       "size": 978,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 146
+      "gameUnits": 138
     },
     "loading_screen_preview_state": {
       "name": "loading_screen_preview_state",
@@ -6622,7 +6655,7 @@
       "size": 7120,
       "superclass": "model_hookup",
       "documentationStatus": "undocumented",
-      "gameUnits": 437
+      "gameUnits": 456
     },
     "long_distance_skill_data": {
       "name": "long_distance_skill_data",
@@ -6809,7 +6842,7 @@
       "size": 1345,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 1121
+      "gameUnits": 1134
     },
     "material_flavor": {
       "name": "material_flavor",
@@ -6820,7 +6853,7 @@
       "size": 1338,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 96
+      "gameUnits": 97
     },
     "material_input": {
       "name": "material_input",
@@ -6842,7 +6875,7 @@
       "size": 2266,
       "superclass": "material_input",
       "documentationStatus": "undocumented",
-      "gameUnits": 52
+      "gameUnits": 53
     },
     "material_input_f2": {
       "name": "material_input_f2",
@@ -6886,7 +6919,7 @@
       "size": 2266,
       "superclass": "material_input",
       "documentationStatus": "undocumented",
-      "gameUnits": 5
+      "gameUnits": 6
     },
     "material_input_rgb": {
       "name": "material_input_rgb",
@@ -6897,7 +6930,7 @@
       "size": 2269,
       "superclass": "material_input",
       "documentationStatus": "undocumented",
-      "gameUnits": 21
+      "gameUnits": 24
     },
     "material_input_rgba": {
       "name": "material_input_rgba",
@@ -6908,7 +6941,7 @@
       "size": 2270,
       "superclass": "material_input",
       "documentationStatus": "undocumented",
-      "gameUnits": 2
+      "gameUnits": 5
     },
     "material_input_str": {
       "name": "material_input_str",
@@ -6996,7 +7029,7 @@
       "size": 1009,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 282
+      "gameUnits": 283
     },
     "maya_vas_modifier": {
       "name": "maya_vas_modifier",
@@ -7029,7 +7062,7 @@
       "size": 3904,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 1381
+      "gameUnits": 1404
     },
     "mirror_camera": {
       "name": "mirror_camera",
@@ -7227,7 +7260,7 @@
       "size": 7249,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 11155
+      "gameUnits": 12577
     },
     "model_desc": {
       "name": "model_desc",
@@ -7315,7 +7348,7 @@
       "size": 3535,
       "superclass": "particle_set",
       "documentationStatus": "undocumented",
-      "gameUnits": 127
+      "gameUnits": 129
     },
     "model_template": {
       "name": "model_template",
@@ -7392,7 +7425,7 @@
       "size": 6777,
       "superclass": "mover_action",
       "documentationStatus": "undocumented",
-      "gameUnits": 328
+      "gameUnits": 340
     },
     "mover_anim_props": {
       "name": "mover_anim_props",
@@ -7414,7 +7447,7 @@
       "size": 4482,
       "superclass": "condition_model",
       "documentationStatus": "undocumented",
-      "gameUnits": 446
+      "gameUnits": 482
     },
     "mover_hookup": {
       "name": "mover_hookup",
@@ -7425,7 +7458,7 @@
       "size": 4868,
       "superclass": "model_hookup",
       "documentationStatus": "undocumented",
-      "gameUnits": 64
+      "gameUnits": 65
     },
     "mover_model": {
       "name": "mover_model",
@@ -7458,7 +7491,7 @@
       "size": 7439,
       "superclass": "mover_model_base",
       "documentationStatus": "undocumented",
-      "gameUnits": 231
+      "gameUnits": 244
     },
     "msgbox_hdl": {
       "name": "msgbox_hdl",
@@ -7524,7 +7557,7 @@
       "size": 803,
       "superclass": "job_detail_base_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "multiplayer_car_job_detail_hdl": {
       "name": "multiplayer_car_job_detail_hdl",
@@ -7920,7 +7953,7 @@
       "size": 1357,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 115
+      "gameUnits": 126
     },
     "online_achievement_hdl": {
       "name": "online_achievement_hdl",
@@ -8690,7 +8723,7 @@
       "size": 5467,
       "superclass": "core_camera",
       "documentationStatus": "undocumented",
-      "gameUnits": 128
+      "gameUnits": 184
     },
     "overlay_def": {
       "name": "overlay_def",
@@ -8723,7 +8756,7 @@
       "size": 2844,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 1
     },
     "oversize_job_save": {
       "name": "oversize_job_save",
@@ -8778,7 +8811,7 @@
       "size": 4138,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 345
     },
     "oversize_route_offers": {
       "name": "oversize_route_offers",
@@ -8899,7 +8932,7 @@
       "size": 9197,
       "superclass": "parked_model_base",
       "documentationStatus": "undocumented",
-      "gameUnits": 160
+      "gameUnits": 178
     },
     "parked_vehicle": {
       "name": "parked_vehicle",
@@ -8910,7 +8943,7 @@
       "size": 13255,
       "superclass": "parked_model_base",
       "documentationStatus": "undocumented",
-      "gameUnits": 335
+      "gameUnits": 337
     },
     "particle_emitter": {
       "name": "particle_emitter",
@@ -8921,7 +8954,7 @@
       "size": 22240,
       "superclass": "particle_gen",
       "documentationStatus": "undocumented",
-      "gameUnits": 33
+      "gameUnits": 35
     },
     "particle_gen": {
       "name": "particle_gen",
@@ -9075,7 +9108,7 @@
       "size": 1006,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 77
+      "gameUnits": 99
     },
     "photo_album_hdl": {
       "name": "photo_album_hdl",
@@ -9108,7 +9141,7 @@
       "size": 2060,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 619
+      "gameUnits": 686
     },
     "photo_album_preview_hdl": {
       "name": "photo_album_preview_hdl",
@@ -9273,7 +9306,7 @@
       "size": 5583,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 11
+      "gameUnits": 31
     },
     "physics_powertrain": {
       "name": "physics_powertrain",
@@ -9295,7 +9328,7 @@
       "size": 10003,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 679
+      "gameUnits": 2268
     },
     "physics_trailer": {
       "name": "physics_trailer",
@@ -9377,9 +9410,9 @@
     "player_bus_job": {
       "name": "player_bus_job",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/player_bus_job.json",
-      "hash": "sha256:a1551becbba2ab74b3a12cc813389bec3bdd09005a3a287c55b851e688f034a4",
-      "metaVersion": "0.1.0",
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/player_bus_job.json",
+      "hash": "sha256:91a7cf57df7bea959e3d022559e81ed041c719e46adc0debfabbf729cb5e1ffc",
+      "metaVersion": "0.2.0",
       "size": 5622,
       "superclass": null,
       "documentationStatus": "undocumented",
@@ -9388,10 +9421,10 @@
     "player_bus_job_stage": {
       "name": "player_bus_job_stage",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/player_bus_job_stage.json",
-      "hash": "sha256:363f797970e04856848be6ec19c4b92724071598d15ae947e94d7a99742333df",
-      "metaVersion": "0.1.0",
-      "size": 6275,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/player_bus_job_stage.json",
+      "hash": "sha256:81f3cd71cda8660d2790cdc43231f3312c75f578c599a20b88fdaf0db3780697",
+      "metaVersion": "0.2.0",
+      "size": 7433,
       "superclass": null,
       "documentationStatus": "undocumented",
       "gameUnits": 0
@@ -9537,7 +9570,7 @@
       "size": 1333,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 1047
+      "gameUnits": 0
     },
     "portal_def_override": {
       "name": "portal_def_override",
@@ -9548,7 +9581,7 @@
       "size": 2124,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 22
+      "gameUnits": 0
     },
     "portal_prefab_override": {
       "name": "portal_prefab_override",
@@ -9570,7 +9603,7 @@
       "size": 715,
       "superclass": "ui::handler",
       "documentationStatus": "undocumented",
-      "gameUnits": 1
+      "gameUnits": 0
     },
     "pp_camera": {
       "name": "pp_camera",
@@ -9812,18 +9845,18 @@
       "size": 2463,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 2604
+      "gameUnits": 2660
     },
     "prefab_model": {
       "name": "prefab_model",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/prefab_model.json",
-      "hash": "sha256:ab7a680aa6b81e2808dde131a9965c10fe0c9a1e5238e4d9a1a9ce3c31b58846",
-      "metaVersion": "0.1.0",
-      "size": 12884,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/prefab_model.json",
+      "hash": "sha256:a37d05c40eb95015ea6a2116d0469b1c02a9f097285e2f91d8c11d470f758a02",
+      "metaVersion": "0.2.0",
+      "size": 13350,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 1864
+      "gameUnits": 1926
     },
     "preview_camera": {
       "name": "preview_camera",
@@ -10208,7 +10241,7 @@
       "size": 3192,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 423
+      "gameUnits": 433
     },
     "rain": {
       "name": "rain",
@@ -10450,7 +10483,7 @@
       "size": 3895,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 126
+      "gameUnits": 123
     },
     "road_look": {
       "name": "road_look",
@@ -10461,7 +10494,7 @@
       "size": 24914,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 215
+      "gameUnits": 212
     },
     "road_material_def": {
       "name": "road_material_def",
@@ -10505,7 +10538,7 @@
       "size": 1709,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 91
     },
     "rule": {
       "name": "rule",
@@ -10593,7 +10626,7 @@
       "size": 10092,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 201
+      "gameUnits": 224
     },
     "screen_desc_selector": {
       "name": "screen_desc_selector",
@@ -10846,7 +10879,7 @@
       "size": 628,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 5072
+      "gameUnits": 5143
     },
     "sign_board_model": {
       "name": "sign_board_model",
@@ -10868,7 +10901,7 @@
       "size": 2512,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 5068
+      "gameUnits": 5139
     },
     "sign_conditional_attribute": {
       "name": "sign_conditional_attribute",
@@ -10945,7 +10978,7 @@
       "size": 7981,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 3564
+      "gameUnits": 3596
     },
     "sign_overlay": {
       "name": "sign_overlay",
@@ -11011,7 +11044,7 @@
       "size": 3343,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 6052
+      "gameUnits": 6101
     },
     "sign_template_board_binding": {
       "name": "sign_template_board_binding",
@@ -11022,7 +11055,7 @@
       "size": 1025,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 9679
+      "gameUnits": 9725
     },
     "sign_template_def": {
       "name": "sign_template_def",
@@ -11033,7 +11066,7 @@
       "size": 631,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 6035
+      "gameUnits": 6084
     },
     "sign_template_frame": {
       "name": "sign_template_frame",
@@ -11044,7 +11077,7 @@
       "size": 5048,
       "superclass": "sign_template_item",
       "documentationStatus": "undocumented",
-      "gameUnits": 2964
+      "gameUnits": 2996
     },
     "sign_template_image": {
       "name": "sign_template_image",
@@ -11055,7 +11088,7 @@
       "size": 6496,
       "superclass": "sign_template_item",
       "documentationStatus": "undocumented",
-      "gameUnits": 16723
+      "gameUnits": 16991
     },
     "sign_template_item": {
       "name": "sign_template_item",
@@ -11077,7 +11110,7 @@
       "size": 9666,
       "superclass": "sign_template_text",
       "documentationStatus": "undocumented",
-      "gameUnits": 661
+      "gameUnits": 669
     },
     "sign_template_text": {
       "name": "sign_template_text",
@@ -11088,7 +11121,7 @@
       "size": 7383,
       "superclass": "sign_template_item",
       "documentationStatus": "undocumented",
-      "gameUnits": 21802
+      "gameUnits": 22067
     },
     "sign_text_list_attribute": {
       "name": "sign_text_list_attribute",
@@ -11154,7 +11187,7 @@
       "size": 1721,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 6719
+      "gameUnits": 29477
     },
     "skill_additional_data": {
       "name": "skill_additional_data",
@@ -11341,7 +11374,7 @@
       "size": 2059,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 38
     },
     "sound_multiband_eq_param_data": {
       "name": "sound_multiband_eq_param_data",
@@ -11352,7 +11385,7 @@
       "size": 5705,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 0
+      "gameUnits": 76
     },
     "sound_reverb_data": {
       "name": "sound_reverb_data",
@@ -11363,7 +11396,7 @@
       "size": 5001,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 2
+      "gameUnits": 38
     },
     "sound_three_eq_data": {
       "name": "sound_three_eq_data",
@@ -11374,7 +11407,7 @@
       "size": 2445,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 4
+      "gameUnits": 76
     },
     "special_event_data": {
       "name": "special_event_data",
@@ -11517,7 +11550,7 @@
       "size": 1491,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 202
+      "gameUnits": 208
     },
     "steam_controller_input_context": {
       "name": "steam_controller_input_context",
@@ -11561,7 +11594,7 @@
       "size": 36645,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 246
+      "gameUnits": 238
     },
     "table_view_hdl": {
       "name": "table_view_hdl",
@@ -11594,7 +11627,7 @@
       "size": 1754,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 296
+      "gameUnits": 298
     },
     "terrain_edge": {
       "name": "terrain_edge",
@@ -11605,7 +11638,7 @@
       "size": 1713,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 27
+      "gameUnits": 25
     },
     "terrain_profile": {
       "name": "terrain_profile",
@@ -11616,7 +11649,7 @@
       "size": 1326,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 137
+      "gameUnits": 130
     },
     "time_skip_fade_screen_hdl": {
       "name": "time_skip_fade_screen_hdl",
@@ -11737,7 +11770,7 @@
       "size": 1357,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 18
+      "gameUnits": 30
     },
     "tourist_board_item": {
       "name": "tourist_board_item",
@@ -11748,7 +11781,7 @@
       "size": 5351,
       "superclass": "photo_album_item",
       "documentationStatus": "undocumented",
-      "gameUnits": 16
+      "gameUnits": 28
     },
     "tourist_bus_stop_data": {
       "name": "tourist_bus_stop_data",
@@ -11781,7 +11814,7 @@
       "size": 5236,
       "superclass": "semaphore_model",
       "documentationStatus": "undocumented",
-      "gameUnits": 239
+      "gameUnits": 511
     },
     "tr_semaphore_profile": {
       "name": "tr_semaphore_profile",
@@ -11792,7 +11825,7 @@
       "size": 5548,
       "superclass": "semaphore_profile",
       "documentationStatus": "undocumented",
-      "gameUnits": 397
+      "gameUnits": 459
     },
     "traffic": {
       "name": "traffic",
@@ -11858,7 +11891,7 @@
       "size": 1342,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 238
+      "gameUnits": 269
     },
     "traffic_trailer": {
       "name": "traffic_trailer",
@@ -11869,7 +11902,7 @@
       "size": 21271,
       "superclass": "trailer",
       "documentationStatus": "undocumented",
-      "gameUnits": 322
+      "gameUnits": 387
     },
     "traffic_trailer_type": {
       "name": "traffic_trailer_type",
@@ -11891,7 +11924,7 @@
       "size": 28522,
       "superclass": "core_vehicle",
       "documentationStatus": "undocumented",
-      "gameUnits": 626
+      "gameUnits": 721
     },
     "traffic_vehicle_type": {
       "name": "traffic_vehicle_type",
@@ -11913,7 +11946,7 @@
       "size": 13365,
       "superclass": "core_vehicle",
       "documentationStatus": "undocumented",
-      "gameUnits": 223
+      "gameUnits": 304
     },
     "trailer_adjust_hdl": {
       "name": "trailer_adjust_hdl",
@@ -11935,7 +11968,7 @@
       "size": 8751,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 368
+      "gameUnits": 562
     },
     "trailer_browser_hdl": {
       "name": "trailer_browser_hdl",
@@ -11957,7 +11990,7 @@
       "size": 9188,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 120
+      "gameUnits": 123
     },
     "trailer_category_def": {
       "name": "trailer_category_def",
@@ -11990,7 +12023,7 @@
       "size": 9503,
       "superclass": "accessory_data",
       "documentationStatus": "undocumented",
-      "gameUnits": 184
+      "gameUnits": 288
     },
     "trailer_dealer_online_hdl": {
       "name": "trailer_dealer_online_hdl",
@@ -12012,7 +12045,7 @@
       "size": 8639,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 393
+      "gameUnits": 611
     },
     "trailer_detail_hdl": {
       "name": "trailer_detail_hdl",
@@ -12155,7 +12188,7 @@
       "size": 2060,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 173
+      "gameUnits": 178
     },
     "transmission_names": {
       "name": "transmission_names",
@@ -12188,7 +12221,7 @@
       "size": 5083,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 69
+      "gameUnits": 68
     },
     "trigger_hookup": {
       "name": "trigger_hookup",
@@ -12237,10 +12270,10 @@
     "truck_analysis_category": {
       "name": "truck_analysis_category",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/truck_analysis_category.json",
-      "hash": "sha256:5cc482edd1f63c731eb882011e220ca410e9b7a9b2ecaed40a39160fd05faaa7",
-      "metaVersion": "0.1.0",
-      "size": 2989,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/truck_analysis_category.json",
+      "hash": "sha256:3e02f2564e8821ad6bcb383fd3f35d22d269f07d8f02bb26f6854632a75b8b37",
+      "metaVersion": "0.2.0",
+      "size": 3211,
       "superclass": null,
       "documentationStatus": "undocumented",
       "gameUnits": 5
@@ -12248,10 +12281,10 @@
     "truck_analysis_data": {
       "name": "truck_analysis_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/truck_analysis_data.json",
-      "hash": "sha256:22b1b6a58da8b98886dc69149e5fe8d73e1da087556b77082fb4f9b12132f58f",
-      "metaVersion": "0.1.0",
-      "size": 2573,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/truck_analysis_data.json",
+      "hash": "sha256:18cd2fc4a6f25e1b7924202fa9b0d6eb15e7b87fa43843d0c775eaac8284421c",
+      "metaVersion": "0.2.0",
+      "size": 2684,
       "superclass": null,
       "documentationStatus": "undocumented",
       "gameUnits": 1
@@ -12287,7 +12320,7 @@
       "size": 787,
       "superclass": "truck_config_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 2
+      "gameUnits": 3
     },
     "truck_config_dispatch_hdl": {
       "name": "truck_config_dispatch_hdl",
@@ -12298,7 +12331,7 @@
       "size": 748,
       "superclass": "screen_base_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 11
+      "gameUnits": 12
     },
     "truck_config_hdl": {
       "name": "truck_config_hdl",
@@ -12309,7 +12342,7 @@
       "size": 760,
       "superclass": "truck_base_hdl",
       "documentationStatus": "undocumented",
-      "gameUnits": 3
+      "gameUnits": 4
     },
     "truck_dealer_hdl": {
       "name": "truck_dealer_hdl",
@@ -12540,7 +12573,7 @@
       "size": 10629,
       "superclass": "ui::button",
       "documentationStatus": "undocumented",
-      "gameUnits": 1438
+      "gameUnits": 1522
     },
     "ui::button_group_common": {
       "name": "ui::button_group_common",
@@ -12562,7 +12595,7 @@
       "size": 14182,
       "superclass": "ui::button_group_common",
       "documentationStatus": "undocumented",
-      "gameUnits": 90
+      "gameUnits": 98
     },
     "ui::button_template": {
       "name": "ui::button_template",
@@ -12573,7 +12606,7 @@
       "size": 4637,
       "superclass": "ui::common_template",
       "documentationStatus": "undocumented",
-      "gameUnits": 338
+      "gameUnits": 346
     },
     "ui::child_sized_view": {
       "name": "ui::child_sized_view",
@@ -12584,7 +12617,7 @@
       "size": 8244,
       "superclass": "ui::group",
       "documentationStatus": "undocumented",
-      "gameUnits": 14
+      "gameUnits": 17
     },
     "ui::common_template": {
       "name": "ui::common_template",
@@ -12639,7 +12672,7 @@
       "size": 10669,
       "superclass": "ui::droplist",
       "documentationStatus": "undocumented",
-      "gameUnits": 64
+      "gameUnits": 68
     },
     "ui::dynamic_group": {
       "name": "ui::dynamic_group",
@@ -12716,7 +12749,7 @@
       "size": 7768,
       "superclass": "ui::view",
       "documentationStatus": "undocumented",
-      "gameUnits": 825
+      "gameUnits": 1084
     },
     "ui::handler": {
       "name": "ui::handler",
@@ -12804,7 +12837,7 @@
       "size": 14737,
       "superclass": "ui::inputline",
       "documentationStatus": "undocumented",
-      "gameUnits": 67
+      "gameUnits": 73
     },
     "ui::inputline_template": {
       "name": "ui::inputline_template",
@@ -12826,7 +12859,7 @@
       "size": 14148,
       "superclass": "ui::dynamic_layout",
       "documentationStatus": "undocumented",
-      "gameUnits": 160
+      "gameUnits": 178
     },
     "ui::link_text": {
       "name": "ui::link_text",
@@ -12837,7 +12870,7 @@
       "size": 8671,
       "superclass": "ui::text_common",
       "documentationStatus": "undocumented",
-      "gameUnits": 11
+      "gameUnits": 12
     },
     "ui::list": {
       "name": "ui::list",
@@ -12859,7 +12892,7 @@
       "size": 13083,
       "superclass": "ui::list",
       "documentationStatus": "undocumented",
-      "gameUnits": 118
+      "gameUnits": 124
     },
     "ui::logview": {
       "name": "ui::logview",
@@ -12881,7 +12914,7 @@
       "size": 8816,
       "superclass": "ui::text_common",
       "documentationStatus": "undocumented",
-      "gameUnits": 49
+      "gameUnits": 51
     },
     "ui::padding": {
       "name": "ui::padding",
@@ -12892,7 +12925,7 @@
       "size": 7018,
       "superclass": "ui::view",
       "documentationStatus": "undocumented",
-      "gameUnits": 46
+      "gameUnits": 49
     },
     "ui::parent_sized_view": {
       "name": "ui::parent_sized_view",
@@ -12914,7 +12947,7 @@
       "size": 9334,
       "superclass": "ui::group",
       "documentationStatus": "undocumented",
-      "gameUnits": 126
+      "gameUnits": 131
     },
     "ui::profilerhdl": {
       "name": "ui::profilerhdl",
@@ -12991,7 +13024,7 @@
       "size": 15442,
       "superclass": "ui::slider",
       "documentationStatus": "undocumented",
-      "gameUnits": 121
+      "gameUnits": 126
     },
     "ui::slider_template": {
       "name": "ui::slider_template",
@@ -13024,7 +13057,7 @@
       "size": 14663,
       "superclass": "ui::list_common",
       "documentationStatus": "undocumented",
-      "gameUnits": 30
+      "gameUnits": 35
     },
     "ui::table_row_template": {
       "name": "ui::table_row_template",
@@ -13035,7 +13068,7 @@
       "size": 10441,
       "superclass": "ui::button_template",
       "documentationStatus": "undocumented",
-      "gameUnits": 9
+      "gameUnits": 10
     },
     "ui::template_manager": {
       "name": "ui::template_manager",
@@ -13057,7 +13090,7 @@
       "size": 7374,
       "superclass": "ui::view",
       "documentationStatus": "undocumented",
-      "gameUnits": 688
+      "gameUnits": 1964
     },
     "ui::text_common": {
       "name": "ui::text_common",
@@ -13068,7 +13101,7 @@
       "size": 8195,
       "superclass": "ui::text",
       "documentationStatus": "undocumented",
-      "gameUnits": 2440
+      "gameUnits": 3086
     },
     "ui::text_table_common": {
       "name": "ui::text_table_common",
@@ -13079,7 +13112,7 @@
       "size": 10512,
       "superclass": "ui::text_common",
       "documentationStatus": "undocumented",
-      "gameUnits": 61
+      "gameUnits": 68
     },
     "ui::text_table_template": {
       "name": "ui::text_table_template",
@@ -13101,7 +13134,7 @@
       "size": 1872,
       "superclass": "ui::common_template",
       "documentationStatus": "undocumented",
-      "gameUnits": 347
+      "gameUnits": 614
     },
     "ui::tooltip": {
       "name": "ui::tooltip",
@@ -13200,7 +13233,7 @@
       "size": 9807,
       "superclass": "ui::group",
       "documentationStatus": "undocumented",
-      "gameUnits": 157
+      "gameUnits": 191
     },
     "ui_animation": {
       "name": "ui_animation",
@@ -13233,7 +13266,7 @@
       "size": 10750,
       "superclass": "ui::window",
       "documentationStatus": "undocumented",
-      "gameUnits": 236
+      "gameUnits": 246
     },
     "ui_cargo_filter_data": {
       "name": "ui_cargo_filter_data",
@@ -13277,7 +13310,7 @@
       "size": 9786,
       "superclass": "ui::group",
       "documentationStatus": "undocumented",
-      "gameUnits": 5
+      "gameUnits": 6
     },
     "ui_company_base_widget": {
       "name": "ui_company_base_widget",
@@ -13420,7 +13453,7 @@
       "size": 11353,
       "superclass": "ui::view",
       "documentationStatus": "undocumented",
-      "gameUnits": 4
+      "gameUnits": 20
     },
     "ui_graph": {
       "name": "ui_graph",
@@ -13618,7 +13651,7 @@
       "size": 9235,
       "superclass": "ui::text",
       "documentationStatus": "undocumented",
-      "gameUnits": 1
+      "gameUnits": 108
     },
     "ui_truck_scene": {
       "name": "ui_truck_scene",
@@ -13640,7 +13673,7 @@
       "size": 7422,
       "superclass": "ui_simple_scene",
       "documentationStatus": "undocumented",
-      "gameUnits": 5
+      "gameUnits": 6
     },
     "ui_truck_scene_base_config": {
       "name": "ui_truck_scene_base_config",
@@ -13651,7 +13684,7 @@
       "size": 16518,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 42
+      "gameUnits": 43
     },
     "ui_truck_scene_config": {
       "name": "ui_truck_scene_config",
@@ -13673,7 +13706,7 @@
       "size": 7866,
       "superclass": "ui_truck_scene_base",
       "documentationStatus": "undocumented",
-      "gameUnits": 52
+      "gameUnits": 54
     },
     "ui_vehicle_preview_tooltip": {
       "name": "ui_vehicle_preview_tooltip",
@@ -13728,7 +13761,7 @@
       "size": 606,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 10
+      "gameUnits": 38
     },
     "urgent_job_skill_data": {
       "name": "urgent_job_skill_data",
@@ -13860,7 +13893,7 @@
       "size": 5442,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 356
+      "gameUnits": 361
     },
     "vegetation_model": {
       "name": "vegetation_model",
@@ -13871,18 +13904,18 @@
       "size": 3248,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 2505
+      "gameUnits": 2546
     },
     "vehicle": {
       "name": "vehicle",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/vehicle.json",
-      "hash": "sha256:58667bfcdd3f1ebee4557c3efd89a18fe169bfa46da8b20189a818a2241d03d8",
-      "metaVersion": "0.1.0",
-      "size": 15156,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/vehicle.json",
+      "hash": "sha256:d8a726a4a6cd005bb695845156f7053209e4ae7fcd4a3bffc4e15cabd9d51ca8",
+      "metaVersion": "0.2.0",
+      "size": 15534,
       "superclass": "core_vehicle",
       "documentationStatus": "undocumented",
-      "gameUnits": 15
+      "gameUnits": 227
     },
     "vehicle_accessory": {
       "name": "vehicle_accessory",
@@ -13893,7 +13926,7 @@
       "size": 1352,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 1517
+      "gameUnits": 3387
     },
     "vehicle_addon_accessory": {
       "name": "vehicle_addon_accessory",
@@ -13904,7 +13937,7 @@
       "size": 2983,
       "superclass": "vehicle_accessory",
       "documentationStatus": "undocumented",
-      "gameUnits": 862
+      "gameUnits": 5376
     },
     "vehicle_adjustments_hdl": {
       "name": "vehicle_adjustments_hdl",
@@ -13920,10 +13953,10 @@
     "vehicle_animation_data": {
       "name": "vehicle_animation_data",
       "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@e264e041ddb3499c53b1ddcd872b4dbbc1becf0e/data/dist/v3/vehicle_animation_data.json",
-      "hash": "sha256:2894a548e2617cc391235f01ac8c3b174cebce4ea873d26eb87b9bb0d28b25f7",
-      "metaVersion": "0.1.0",
-      "size": 3796,
+      "url": "https://cdn.jsdelivr.net/gh/duhnunes/scs-schema@3749cb53b72ce43249a75eba0159698429952c29/data/dist/v3/vehicle_animation_data.json",
+      "hash": "sha256:6e540fff89ca1a274e39edd11f6e6633073726fab828e75f8a4cb57f9722e89d",
+      "metaVersion": "0.2.0",
+      "size": 3817,
       "superclass": null,
       "documentationStatus": "undocumented",
       "gameUnits": 0
@@ -14025,7 +14058,7 @@
       "size": 3583,
       "superclass": "vehicle_addon_accessory",
       "documentationStatus": "undocumented",
-      "gameUnits": 2
+      "gameUnits": 12
     },
     "vehicle_garage_dispatch_hdl": {
       "name": "vehicle_garage_dispatch_hdl",
@@ -14091,7 +14124,7 @@
       "size": 12507,
       "superclass": "vehicle_camera",
       "documentationStatus": "undocumented",
-      "gameUnits": 7
+      "gameUnits": 43
     },
     "vehicle_lamp_setup": {
       "name": "vehicle_lamp_setup",
@@ -14102,7 +14135,7 @@
       "size": 4402,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 2
+      "gameUnits": 8
     },
     "vehicle_lamp_wire_composite": {
       "name": "vehicle_lamp_wire_composite",
@@ -14113,7 +14146,7 @@
       "size": 7583,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 10
+      "gameUnits": 40
     },
     "vehicle_mode_sdesc": {
       "name": "vehicle_mode_sdesc",
@@ -14135,7 +14168,7 @@
       "size": 3731,
       "superclass": "vehicle_accessory",
       "documentationStatus": "undocumented",
-      "gameUnits": 292
+      "gameUnits": 594
     },
     "vehicle_particle": {
       "name": "vehicle_particle",
@@ -14256,7 +14289,7 @@
       "size": 2619,
       "superclass": "vehicle_accessory",
       "documentationStatus": "undocumented",
-      "gameUnits": 2961
+      "gameUnits": 6654
     },
     "viewpoint_cutscene_hdl": {
       "name": "viewpoint_cutscene_hdl",
@@ -14432,7 +14465,7 @@
       "size": 972,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 2
+      "gameUnits": 38
     },
     "workshop_item_data": {
       "name": "workshop_item_data",
@@ -14476,7 +14509,7 @@
       "size": 2190,
       "superclass": null,
       "documentationStatus": "undocumented",
-      "gameUnits": 1
+      "gameUnits": 0
     },
     "xmat_auto_header": {
       "name": "xmat_auto_header",
